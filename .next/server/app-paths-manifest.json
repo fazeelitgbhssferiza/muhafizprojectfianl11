@@ -1,0 +1,8 @@
+{
+  "/page": "app/page.js",
+  "/auth/login/page": "app/auth/login/page.js",
+  "/Helpline/page": "app/Helpline/page.js",
+  "/AdminDashboard/Video-Lectures-Management/page": "app/AdminDashboard/Video-Lectures-Management/page.js",
+  "/AdminDashboard/Complaints-Management/page": "app/AdminDashboard/Complaints-Management/page.js",
+  "/AdminDashboard/Message-Management/page": "app/AdminDashboard/Message-Management/page.js"
+}
